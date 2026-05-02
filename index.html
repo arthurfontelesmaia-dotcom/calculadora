@@ -1,0 +1,31 @@
+<!Doctype html>
+<html lang="PT"></html>
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="quadro">
+        <div id="display">
+            <input id="resultados" value="0" readonly>
+        </div>
+        <div id="numeros">
+            <button class="btn" id="btn7" onclick="numeros(this)" value="7">7</button>
+            <button class="btn" id="btn8" onclick="numeros(this)" value="8">8</button>
+            <button class="btn" id="btn9" onclick="numeros(this)" value="9">9</button>
+            <button class="ope" id="btnlimpar" onclick="limpar()">C</button>
+            <button class="btn" id="btn4" onclick="numeros(this)" value="4">4</button>
+            <button class="btn" id="btn5" onclick="numeros(this)" value="5">5</button>
+            <button class="btn" id="btn6" onclick="numeros(this)" value="6">6</button>
+            <button class="ope" id="btndivisao" onclick="operacao(this)" value="/">/</button>
+            <button class="btn" id="btn1" onclick="numeros(this)" value="1">1</button>
+            <button class="btn" id="btn2" onclick="numeros(this)" value="2">2</button>
+            <button class="btn" id="btn3" onclick="numeros(this)" value="3">3</button>
+            <button class="ope" id="btnsoma" onclick="operacao(this)" value="+">+</button>
+            <button class="ope" id="btnsubtracao" onclick="operacao(this)" value="-">-</button>
+            <button class="btn" id="btn0" onclick="numeros(this)" value="0">0</button>
+            <button class="ope" id="btnmultiplicacao" onclick="operacao(this)" value="x">X</button>
+            <button class="ope" id="btnigual" onclick="resultado()" value="">=</button>
+        </div>
+    </div>
+    <script src="main.js"></script>
+</body>
